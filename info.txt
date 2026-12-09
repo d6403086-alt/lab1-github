@@ -1,0 +1,4 @@
+Nume: Lisenco Daria
+Grupa: IT 2601
+Disciplina: TDCC
+Tema: Exerciții pentru învățarea GitHub
