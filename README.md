@@ -7,3 +7,7 @@ Repository creat pentru Sarcina practică TIII.4.2 (GitHub).
 
 - Autor: Lisenco Daria
 - Grupa: IT 2601
+
+## Descriere
+
+Acest paragraf a fost adăugat pe ramura `feature-descriere` și ajunge în `main` printr-un Pull Request.
