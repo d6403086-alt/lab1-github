@@ -11,3 +11,8 @@ Repository creat pentru Sarcina practică TIII.4.2 (GitHub).
 ## Descriere
 
 Acest paragraf a fost adăugat pe ramura `feature-descriere` și ajunge în `main` printr-un Pull Request.
+
+## Fișiere
+
+- `README.md` – prezentarea repository-ului
+- `info.txt` – datele autorului și tema lucrării
